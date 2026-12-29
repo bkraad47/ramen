@@ -14,7 +14,7 @@ aws = ["boto3>=1.35"]
 # §21.6 (AKS): the az:// code bucket through workload identity
 azure = ["azure-storage-blob>=12.24", "azure-identity>=1.19"]
 # D46: the flagship guardrails engine; optional so the runtime itself stays small (installed in the worker image).
-nemo = ["nemoguardrails>=0.24,<0.25"]
+nemo = ["nemoguardrails>=0.24,<0.26"]
 
 [build-system]
 requires = ["hatchling"]
